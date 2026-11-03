@@ -1017,7 +1017,7 @@ void GrammarGenerator::generate_reduce_transition( GrammarState* state, const Gr
             {
                 error( production->line(), PARSER_ERROR_PARSE_TABLE_CONFLICT, "shift/reduce conflict for '%s' on '%s'", production->symbol()->identifier().c_str(), symbol->lexeme().c_str() );
             }
-            else if ( production->precedence() > symbol->precedence() || (symbol->precedence() == production->precedence() && symbol->associativity() == ASSOCIATE_RIGHT) )
+            else if ( production->precedence() > symbol->precedence() || (symbol->precedence() == production->precedence() && symbol->associativity() == ASSOCIATE_LEFT) )
             {
                 transition->override_shift_to_reduce( production );
             }
