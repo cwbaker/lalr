@@ -7,6 +7,7 @@
 #include "GrammarSymbol.hpp"
 #include "assert.hpp"
 #include <algorithm>
+#include <utility>
 #include <limits>
 
 using std::min;
