@@ -1,7 +1,7 @@
 xml {
    %whitespace "[ \t\r\n]*";
-   %left '<' '>';
-   %left name;
+   %right '<' '>';
+   %right name;
    document: prolog element [document];
    prolog: "<\?xml" attributes "\?>" | ;
    elements: elements element [add_element] | element [create_element] | %precedence '<';
